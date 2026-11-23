@@ -219,17 +219,6 @@
         s.defer = true;
         document.body.appendChild(s);
         s.onload = function() {
-          var el = document.createElement('elevenlabs-convai');
-          el.setAttribute('agent-id', 'agent_7801kp0hpr6gfvct6ew70a890689');
-          el.setAttribute('placement', 'bottom-right');
-          el.setAttribute('avatar-image-url', window.location.origin + '/favicon.png');
-          el.setAttribute('text-contents', JSON.stringify({ main_label: 'Katimoja AI' }));
-          // On phones keep the assistant as a small corner button so it doesn't cover page content
-          if (window.matchMedia('(max-width: 767px)').matches) {
-            el.setAttribute('variant', 'tiny');
-            el.setAttribute('placement', 'bottom-right');
-          }
-          document.body.appendChild(el);
           // AMA - CalBank agent, bottom-left
           var ama = document.createElement('elevenlabs-convai');
           ama.setAttribute('agent-id', 'agent_3301m57p4e45ejma82qaqaw78zgr');
