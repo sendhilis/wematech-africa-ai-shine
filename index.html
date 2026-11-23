@@ -226,6 +226,13 @@
           ama.setAttribute('text-contents', JSON.stringify({ main_label: 'AMA - CalBank' }));
           if (window.matchMedia('(max-width: 767px)').matches) ama.setAttribute('variant', 'tiny');
           document.body.appendChild(ama);
+          // ABENA - GCB Bank agent, bottom-right
+          var abena = document.createElement('elevenlabs-convai');
+          abena.setAttribute('agent-id', 'agent_7301m839zpqpe5p9sc6yjekg7bp7');
+          abena.setAttribute('placement', 'bottom-right');
+          abena.setAttribute('text-contents', JSON.stringify({ main_label: 'ABENA - GCB Bank' }));
+          if (window.matchMedia('(max-width: 767px)').matches) abena.setAttribute('variant', 'tiny');
+          document.body.appendChild(abena);
         };
       }
       if ('requestIdleCallback' in window) {
