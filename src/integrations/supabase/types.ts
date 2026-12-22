@@ -25,6 +25,7 @@ export type Database = {
           read: boolean
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           circular_id: string
           created_at?: string
@@ -73,6 +74,7 @@ export type Database = {
           title: string
           topics: string[]
         }
+        ComputedFields: never
         Insert: {
           body?: string | null
           country: string
@@ -134,6 +136,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           channel_email?: string | null
           channel_slack_webhook?: string | null
@@ -179,6 +182,7 @@ export type Database = {
           organization: string | null
           solution_interest: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -216,6 +220,7 @@ export type Database = {
           source_url: string
           storage_path: string
         }
+        ComputedFields: never
         Insert: {
           byte_size?: number
           captured_at?: string
@@ -259,7 +264,7 @@ export type Database = {
           artifacts_stored: number
           circulars_inserted: number
           countries: string[]
-          errors: Json
+          errors: NonNullable<Json>
           finished_at: string | null
           id: string
           mode: string
@@ -269,11 +274,12 @@ export type Database = {
           status: string
           triggered_by: string | null
         }
+        ComputedFields: never
         Insert: {
           artifacts_stored?: number
           circulars_inserted?: number
           countries?: string[]
-          errors?: Json
+          errors?: NonNullable<Json>
           finished_at?: string | null
           id?: string
           mode?: string
@@ -287,7 +293,7 @@ export type Database = {
           artifacts_stored?: number
           circulars_inserted?: number
           countries?: string[]
-          errors?: Json
+          errors?: NonNullable<Json>
           finished_at?: string | null
           id?: string
           mode?: string
@@ -309,6 +315,7 @@ export type Database = {
           name: string
           organization: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           demo_date: string
@@ -338,6 +345,7 @@ export type Database = {
           id: string
           verified: boolean
         }
+        ComputedFields: never
         Insert: {
           code: string
           created_at?: string
@@ -367,6 +375,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           country?: string | null
           created_at?: string
@@ -396,6 +405,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
